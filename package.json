@@ -1,0 +1,26 @@
+{
+  "name": "sicbo-789club-ai",
+  "version": "1.0.0",
+  "description": "AI Ensemble Super Predictor cho trò chơi Sicbo/Tài Xỉu (T-X-B) trên 789 Club.",
+  "main": "sicbo789club.js",
+  "type": "module",
+  "scripts": {
+    "start": "node sicbo789club.js",
+    "dev": "node sicbo789club.js"
+  },
+  "keywords": [
+    "sicbo",
+    "taixiu",
+    "fastify",
+    "nodejs",
+    "ai",
+    "machine-learning"
+  ],
+  "author": "GiaThinhzZz",
+  "license": "ISC",
+  "dependencies": {
+    "@fastify/cors": "^8.5.0",
+    "fastify": "^4.25.2",
+    "node-fetch": "^3.3.2"
+  }
+}
